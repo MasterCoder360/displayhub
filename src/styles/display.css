@@ -1008,7 +1008,7 @@
 
 .overlay-btn.secondary {
   background: rgba(246, 240, 228, 0.08);
-  border: 1px solid rgba(246, 240, 228, 0.12);
+  border: 1px solid rgba(246, 240, 228, 0.24);
   color: #f3ead8;
 }
 
