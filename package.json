@@ -1,0 +1,30 @@
+{
+  "name": "displayhub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn an old tablet or computer into a Quran smart display, with a phone control panel.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "build": "vite build",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/manrope": "^5.3.2",
+    "express": "^4.22.3",
+    "lucide-react": "^1.94.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-legacy": "^8.2.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "core-js": "^3.51.0",
+    "terser": "^5.51.4",
+    "vite": "^8.4.4"
+  }
+}
